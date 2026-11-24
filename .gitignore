@@ -1,0 +1,13 @@
+# Python 虚拟环境与缓存
+.venv/
+__pycache__/
+
+# IDE 配置
+.idea/
+
+# 生成的报表产物（脚本可随时重新生成）
+sales_report_*.html
+/output/
+reference/
+完整数仓实操手册.md
+练习说明.md
