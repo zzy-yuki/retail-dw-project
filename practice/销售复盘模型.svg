@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="490" viewBox="0 0 1040 490" role="img" aria-labelledby="title desc">
+  <title id="title">月度销售复盘的数据模型</title>
+  <desc id="desc">交易明细按月和品类汇总。月报金额来自品类汇总，买家数从交易明细按月去重。月内品类排行提供上月对比视图。Superset 读取月报和品类变化视图。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#476b78"/></marker>
+    <style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#153544}.tbl{font:600 17px Consolas,monospace}.note{font-size:15px}.box{fill:#eff7f5;stroke:#8ab5ac;stroke-width:1.4}.link{fill:none;stroke:#476b78;stroke-width:2;marker-end:url(#arrow)}</style>
+  </defs>
+  <rect width="1040" height="490" fill="#fff"/>
+  <text x="36" y="49" font-size="28" font-weight="700">电商月度销售复盘 · 数据模型</text>
+  <path class="link" d="M216 202H270V114H313"/><path class="link" d="M216 202H270V290H313"/>
+  <path class="link" d="M460 247V156"/><path class="link" d="M582 290H645"/>
+  <path class="link" d="M794 327V370"/><path class="link" d="M582 115H644"/>
+  <path class="link" d="M938 410H996V118H943"/>
+  <rect class="box" x="34" y="164" width="182" height="76" rx="7"/>
+  <text class="tbl" x="49" y="195">dwd_orders</text><text class="note" x="49" y="220">一行一张有效小票</text>
+  <rect class="box" x="316" y="77" width="266" height="76" rx="7"/>
+  <text class="tbl" x="331" y="109">dm_monthly_sales</text><text class="note" x="331" y="134">每月一行，买家数从明细去重</text>
+  <rect class="box" x="316" y="250" width="266" height="76" rx="7"/>
+  <text class="tbl" x="331" y="282">dws_category_month</text><text class="note" x="331" y="307">月 × 品类，金额、件数及小票数</text>
+  <text class="note" x="475" y="201">金额、件数上卷</text>
+  <rect class="box" x="649" y="250" width="289" height="76" rx="7"/>
+  <text class="tbl" x="664" y="282">dm_category_month_rank</text><text class="note" x="664" y="307">月 × 品类，月内销售额与排名</text>
+  <rect class="box" x="649" y="375" width="289" height="76" rx="7"/>
+  <text class="tbl" x="664" y="406">vw_category_month_change</text><text class="note" x="664" y="432">月 × 品类，上月金额与增减额</text>
+  <rect x="649" y="77" width="289" height="76" rx="7" fill="#153f4e"/>
+  <text x="664" y="109" style="fill:white;font-size:19px;font-weight:700">Superset · 月度销售复盘</text>
+  <text x="664" y="134" style="fill:white;font-size:15px">销售与品类 ｜ 购买客户与消费</text>
+</svg>
