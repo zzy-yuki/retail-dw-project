@@ -22,6 +22,8 @@ SELECT customer_id,
        SUM(line_amount)              -- 金额用 DECIMAL 累加，不用 DOUBLE
 FROM dwd_orders
 GROUP BY customer_id, order_date;    -- 分组字段就是这张表的粒度
+
+
 -- ========== 第二张：DWS 品类月汇总 ==========
 -- 粒度：一个月 × 一个品类 一行
 -- 主键候选：stat_month + category
